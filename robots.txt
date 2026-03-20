@@ -1,0 +1,34 @@
+User-agent: *
+Allow: /
+
+# Block aggressive crawlers
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: rogerbot
+Disallow: /
+
+User-agent: exabot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+# Sitemaps - PERBAIKI INI!
+Sitemap: https://kinglastehnik.com/sitemap.xml
+Sitemap: https://kinglastehnik.com/sitemap-products.xml
+Sitemap: https://kinglastehnik.com/sitemap-posts.xml
+
+# Copyright & Protection
+# © 2024 MITRAJAYA LAS. All rights reserved.
+# Unauthorized copying, reproduction, or distribution of content is prohibited.
+# Content is protected by copyright and intellectual property laws.

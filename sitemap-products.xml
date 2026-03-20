@@ -1,0 +1,22 @@
+---
+layout: none
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  {% for product in site.products %}
+  <url>
+    <loc>{{ product.url | absolute_url | xml_escape }}</loc>
+    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    {% if product.image %}
+    <image:image>
+      <image:loc>{{ product.image | absolute_url | xml_escape }}</image:loc>
+      <image:title>{{ product.title | xml_escape }}</image:title>
+      <image:caption>{{ product.description | xml_escape }}</image:caption>
+    </image:image>
+    {% endif %}
+  </url>
+  {% endfor %}
+</urlset>
